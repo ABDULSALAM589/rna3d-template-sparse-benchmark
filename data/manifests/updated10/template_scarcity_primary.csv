@@ -1,0 +1,41 @@
+﻿model,target,tm_threshold,expected_comparisons,resolved_comparisons,unresolved_comparisons,hit_count,native_coverage_pct,screening_result,scope
+NuFold,R1209,0.45,3981,3881,100,0,100.00,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+Protenix,R1209,0.45,3785,3685,100,0,100.00,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+RhoFold+,R1209,0.45,4031,3931,100,0,100.00,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+trRosettaRNA2,R1209,0.45,4726,4626,100,0,100.00,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+NuFold,R1205,0.45,3981,3881,100,0,91.53,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+Protenix,R1205,0.45,3785,3685,100,0,91.53,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+RhoFold+,R1205,0.45,4031,3931,100,0,91.53,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+trRosettaRNA2,R1205,0.45,4726,4626,100,0,91.53,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+NuFold,R1296,0.45,3981,3881,100,0,100.00,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+Protenix,R1296,0.45,3785,3685,100,0,100.00,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+RhoFold+,R1296,0.45,4031,3931,100,0,100.00,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+trRosettaRNA2,R1296,0.45,4726,4626,100,0,100.00,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+NuFold,R1242,0.45,3981,3881,100,0,98.54,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+Protenix,R1242,0.45,3785,3685,100,0,98.54,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+RhoFold+,R1242,0.45,4031,3931,100,0,98.54,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+trRosettaRNA2,R1242,0.45,4726,4626,100,0,98.54,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+NuFold,R1212,0.45,3981,3881,100,0,47.37,No matches detected in resolved comparisons; partial native reference,Historical representative-set audit; strict clearance and training independence not established
+Protenix,R1212,0.45,3785,3685,100,0,47.37,No matches detected in resolved comparisons; partial native reference,Historical representative-set audit; strict clearance and training independence not established
+RhoFold+,R1212,0.45,4031,3931,100,0,47.37,No matches detected in resolved comparisons; partial native reference,Historical representative-set audit; strict clearance and training independence not established
+trRosettaRNA2,R1212,0.45,4726,4626,100,0,47.37,No matches detected in resolved comparisons; partial native reference,Historical representative-set audit; strict clearance and training independence not established
+NuFold,8YDC_A,0.45,3987,3887,100,0,98.28,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+Protenix,8YDC_A,0.45,3790,3690,100,0,98.28,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+RhoFold+,8YDC_A,0.45,4037,3937,100,0,98.28,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+trRosettaRNA2,8YDC_A,0.45,4734,4634,100,0,98.28,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+NuFold,8HZL_B,0.45,3987,3887,100,0,100.00,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+Protenix,8HZL_B,0.45,3790,3690,100,0,100.00,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+RhoFold+,8HZL_B,0.45,4037,3937,100,0,100.00,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+trRosettaRNA2,8HZL_B,0.45,4736,4636,100,0,100.00,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+NuFold,9DIB_B,0.45,3991,3891,100,0,91.89,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+Protenix,9DIB_B,0.45,3795,3695,100,0,91.89,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+RhoFold+,9DIB_B,0.45,4041,3941,100,0,91.89,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+trRosettaRNA2,9DIB_B,0.45,4738,4638,100,0,91.89,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+NuFold,8XTP_A,0.45,3990,3890,100,2,100.00,Historical matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+Protenix,8XTP_A,0.45,3794,3694,100,2,100.00,Historical matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+RhoFold+,8XTP_A,0.45,4040,3940,100,2,100.00,Historical matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+trRosettaRNA2,8XTP_A,0.45,4737,4637,100,2,100.00,Historical matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+NuFold,R1288,0.45,7962,7762,200,0,100.00,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+Protenix,R1288,0.45,7570,7370,200,0,100.00,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+RhoFold+,R1288,0.45,8062,7862,200,0,100.00,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established
+trRosettaRNA2,R1288,0.45,9452,9252,200,0,100.00,No matches detected in resolved comparisons,Historical representative-set audit; strict clearance and training independence not established

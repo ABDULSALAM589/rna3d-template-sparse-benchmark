@@ -1,0 +1,84 @@
+{
+  "scope": "frozen exploratory cohort; lightweight presentation metadata only; private original inputs unchanged",
+  "private_evidence_sha256": {
+    "RNA3D_MSA_Exploratory_Updated10(2).csv": "2d0d04ccc87e0b0d27350ba4f31fed5422303db9e2dd99262123d554812d1e02",
+    "RNA3D_NuFold_Updated10_Kaggle_Inputs.zip": "9f35d8b7b776e878c6e85b5cf18595ded6b20fd1970ee4aae1dd3d4d5a312234",
+    "RNA3D_Updated10_Evaluation_References.zip": "4f9b7e9596ef349b184bac6e7f87fa5f1f6db794a57ec8f6dafab119478de6a6",
+    "CASP16_Four_Model_Leakage_Native_MSA_Evidence(1).zip": "e2f987ff79b17c8c2230541154649fca5abb4d57b292e55113a6ed2e425dc511",
+    "RNA3D_Short_MSA_Replacement_Evidence(1).zip": "714b737fa00d586c5c3c1341ec90ba0be84ba867411f60dc7f8c9f9ba9f89c78",
+    "RNA3D_Replacement_Finalization_Evidence.zip": "639766e748c92cf2afab8eba03dcd5042f83fd6b3dce3868bad7de0bf8f06a5c",
+    "RNA3D_MSA_Candidate_Screening_Evidence(1).zip": "d12b0a8694e49413e440335b00d0685ab7adbcad44ff7cfb75d339b7ffcd6d02",
+    "Updated10_Native_Review_Evidence.zip": "503bdbc1aacb6025a03f63377002de4526a8886f0f5b107344f82462d36bd4ee",
+    "Updated10_Native_and_Proxy_Review_Supplement.zip": "0223fe477d70207b462fc6a6529719f451edba1ad47d07c6df29b1b052347df8",
+    "Updated10_Historical_Template_Scarcity_20261129T185326Z_Evidence.zip": "f6f6cf0176d82294fedb2d586aa182b92416d6da099222c3c5f1e7166a6d92ae",
+    "Updated10_Strict_Clearance_20261129T190929Z_Evidence.zip": "e4f4d1cf32bd2de6df4247df401d14d92ce11774858a914bfbaae5a61c436f62"
+  },
+  "strict_recovery_members_verified": 72,
+  "strict_recovery_config": {
+    "fingerprint": "acb21a29bf8016a8739e061eca2fe9dace0fae9bb21823155c6406208038bb2c",
+    "config": {
+      "schema": "strict_recovery_v2",
+      "source_zip_sha256": "f6f6cf0176d82294fedb2d586aa182b92416d6da099222c3c5f1e7166a6d92ae",
+      "prior_fingerprint": "606acbd617aa0119fd65071753518b52b1fdbabfc135da15e637873e5c79938c",
+      "native_trace_hashes": {
+        "R1209": "819015c3a96c3ee05033392ff8696acd842e60bc8d87b34d3023d85ee667cd8a",
+        "R1205": "8a96de08c45de13fc2739b47eae76fe74fd3a0e8cc04edd824d501490b03a122",
+        "R1296": "6753ac97114b54c9fa6894e8d7f005f65a341a43ba1caa71aa00aeffb0327fd6",
+        "R1242": "daca171780d12f3fc79be41510fdcc5ed4e8d6bb0c6ed304f598c49f87db6686",
+        "R1212": "b0471f2ac42eb427b03d3211dddc97fe7be32a966eaf3ffbeb3b59fcdfa35e6f",
+        "8YDC_A": "81ce2dee249a6c305973a92950e810158fbfeebf9bceba1f502b40075da01a87",
+        "8HZL_B": "f5244fbaf57b0a75b73b6dd87c12ab8c60053f4f1e1b8fee26694f19c5f0d7a6",
+        "9DIB_B": "e6b3c11ed7681a8252df46094985f236a014ae8c3a5ed3394968bf99c62acb52",
+        "8XTP_A": "ee64f4adbff0328c19563fa09c5bcd9245961fdec2708ac9b13dd716dec19084",
+        "R1288_A": "bbb3e1ba93db6ce84237303a5a9e2ea93780099c7d3780aef6662a7f2cb1a2d8",
+        "R1288_B": "f316b909e8954886f1c8ab33b5452d2838e7779bd9179b0d617ac373b2fa7c53"
+      },
+      "models": {
+        "NuFold": {
+          "model": "NuFold",
+          "checkpoint": "global_step145245.pt",
+          "cutoff": "2022-02-28",
+          "source": "https://doi.org/10.1038/s41467-025-56261-7",
+          "weight_sha": "",
+          "scope": "PDB cutoff; self-distillation not audited"
+        },
+        "RhoFold+": {
+          "model": "RhoFold+",
+          "checkpoint": "pilot checkpoint, commit 6bdfbda720184409eb682ce08c05d258162ddc48",
+          "cutoff": "2022-04-13",
+          "source": "https://doi.org/10.1038/s41592-024-02487-0",
+          "weight_sha": "3adb621978dfcd7ea0dc0edeb520d249f423d61530df85ff58a1fad2f33e5608",
+          "scope": "BGSU representative set version; language model and other data not audited"
+        },
+        "trRosettaRNA2": {
+          "model": "trRosettaRNA2",
+          "checkpoint": "pilot commit d40a40e36617cb4004a11b0a7603167415ed9c52",
+          "cutoff": "2023-12-31",
+          "source": "https://doi.org/10.1038/s42256-026-01223-x",
+          "weight_sha": "",
+          "scope": "Conservative full PDB training set before Jan 2024; benchmark-specific subset before 2022; bpRNA not audited"
+        },
+        "Protenix": {
+          "model": "Protenix",
+          "checkpoint": "protenix_base_default_v1.0.0",
+          "cutoff": "2021-09-30",
+          "source": "https://github.com/bytedance/Protenix/blob/main/docs/supported_models.md",
+          "weight_sha": "",
+          "scope": "Exact named variant cutoff; other training sources not audited"
+        }
+      },
+      "thresholds": [
+        0.4,
+        0.45,
+        0.5
+      ],
+      "coverage_gate": 0.9,
+      "usalign_commit": "177cc8a2bbd3e2a6e9c5faaaa4ff5dfa1e6048f7",
+      "scope": "original representative inventory plus original target-specific candidates; recover unresolved exact chains including hybrids",
+      "max_entry_bytes": 160000000,
+      "pair_timeout": 240
+    }
+  },
+  "source_permissions": "Raw CASP sequences and third-party MSA files withheld pending permission review; no raw source archives included.",
+  "source_assessment_doi": "10.1002/prot.70072"
+}
