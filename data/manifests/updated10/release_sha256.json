@@ -1,0 +1,10 @@
+{
+  "data/manifests/updated10/README.md": "d985cfc24059a62e7bbf9345a18f97a980aa44e1aa11fc4bc029c59bd1cabd6d",
+  "data/manifests/updated10/four_model_leakage_audit.csv": "3d90a94d58fa9a9b6f94964fdd3f7be319112baf822eeda15671314e71b0a18c",
+  "data/manifests/updated10/msa_quality_summary.csv": "06ba095b609479859ef3723c255e997eebdd431d49deda2ff5a07795600ccc6f",
+  "data/manifests/updated10/native_coverage_manifest.csv": "5a0f75d800a8cb9c2403db0449f8a8f854f10fe9a264ee0fda2be57bc9b162d4",
+  "data/manifests/updated10/provenance.json": "c19aeeb36b790aa2636e54dab5e1b1b0b74c969992853aa95687f6cb9c99faba",
+  "data/manifests/updated10/template_scarcity_primary.csv": "47e47e8b730ec6027c638ed4b27054a49f6227ad59a00d0cf81f8f11431cf6b2",
+  "data/metadata/RNA3D_MSA_Exploratory_Updated10.csv": "72ef002646cdda0b5a3190b4dac954bed7daf440b65886e7bb522662fd2ee6ba",
+  "scripts/preprocessing/validate_updated10_summary.py": "8e3319ea7986ebc2f0088d91a6528b9cf32d1c3ebcf172261adb5b5a20857c83"
+}
