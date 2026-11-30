@@ -1,0 +1,183 @@
+{
+  "models": {
+    "nufold": {
+      "archive": "RNA3D_NuFold_Updated10_final_20261127T100546348647Z.zip",
+      "run_config": {
+        "bundle_manifest_sha256": "7192aaae62bb9cc54cb9a8d317e43001e75e6377c4e2d03d1ef188448aad4156",
+        "checkpoint_expected_sha256": null,
+        "checkpoint_sha256": "7e473b98e727c9ae3a88fecd917262fe115f53a9f9c098db965baebe597cfbdb",
+        "exploratory": true,
+        "gpu": "Tesla T4, 15360 MiB, 580.178.04\nTesla T4, 15360 MiB, 580.178.04",
+        "ipknot_sha256": "f1a4f223d8cb9d686d8d334bbeb30fc2dd50ba61d93437ffd335f9785d3cadaa",
+        "model": "NuFold",
+        "model_commit": "f77d34af97c1d0f88b47dd2f3c038004fe2ebe13",
+        "msa_depth_cap": 128,
+        "native_used_for_inference": false,
+        "primary_structure": "unrelaxed_final_recycle",
+        "recycle": 3,
+        "seed": 101,
+        "targets": [
+          "R1209",
+          "R1205",
+          "R1296",
+          "R1288",
+          "R1242",
+          "R1212",
+          "8YDC_A",
+          "8HZL_B",
+          "9DIB_B",
+          "8XTP_A"
+        ]
+      }
+    },
+    "protenix": {
+      "archive": "RNA3D_Protenix_Updated10_final_20261127T124016947022Z.zip",
+      "run_config": {
+        "automatic_search": false,
+        "baseline": "query_only_a3m",
+        "both_conditions_use_msa": true,
+        "both_conditions_use_rna_msa": true,
+        "bundle_manifest_sha256": "7192aaae62bb9cc54cb9a8d317e43001e75e6377c4e2d03d1ef188448aad4156",
+        "checkpoint_digest_scope": "locally computed; no independent reference digest verified",
+        "checkpoint_sha256": "2b7d5a8b30494514fc47fd2271a16260528cdba170ba09cc112fdecd8f85ec04",
+        "cycles": 10,
+        "dependency_note": "NumPy 1.26.4 replaces upstream 2.4.1 for scikit-learn-extra 0.3.0 ABI compatibility",
+        "diffusion_steps": 200,
+        "external_relaxation": false,
+        "gpu": "Tesla T4, 15360 MiB, 580.178.04\nTesla T4, 15360 MiB, 580.178.04",
+        "layernorm": "torch",
+        "model": "Protenix",
+        "model_commit": "85767b811c40ed46e73a9b39519cf6bfca8701ba",
+        "model_name": "protenix_base_default_v1.0.0",
+        "msa": "supplied_msa_model_a3m",
+        "msa_depth_cap": 128,
+        "precision": "fp32",
+        "primary_structure": "diffusion_sample_0_unrelaxed",
+        "samples": 1,
+        "seed": 101,
+        "templates": false,
+        "training_clearance": "UNVERIFIED",
+        "triangle_attention": "torch",
+        "triangle_multiplicative": "torch"
+      }
+    },
+    "rhofoldplus": {
+      "archive": "RNA3D_RhoFoldPlus_Updated10_final_20261127T092055391183Z.zip",
+      "run_config": {
+        "bundle_manifest_sha256": "0129105aeb10f01ff937aff1c78fa9c6d6a1d882297bdf76e5c6b75d147d5397",
+        "checkpoint_sha256": "3adb621978dfcd7ea0dc0edeb520d249f423d61530df85ff58a1fad2f33e5608",
+        "exploratory": true,
+        "gpu": "Tesla T4, 15360 MiB, 580.178.04\nTesla T4, 15360 MiB, 580.178.04",
+        "legacy_relax_steps": 1000,
+        "legacy_source_sha256": "553eb4dfb93ffbd3432cc20e3b4e3a618e6e457c5912fda0dfe39f5caa5654a9",
+        "model": "RhoFold+",
+        "model_commit": "6bdfbda720184409eb682ce08c05d258162ddc48",
+        "msa_depth_cap": 128,
+        "native_used_for_inference": false,
+        "primary_structure": "unrelaxed",
+        "relax_steps": 0,
+        "reuse_legacy": true,
+        "seed": 101,
+        "targets": [
+          "R1209",
+          "R1205",
+          "R1296",
+          "R1288",
+          "R1242",
+          "R1212",
+          "8YDC_A",
+          "8HZL_B",
+          "9DIB_B",
+          "8XTP_A"
+        ]
+      }
+    },
+    "trrosettarna2": {
+      "archive": "RNA3D_trRosettaRNA2_Updated10_final_20261127T102236031482Z.zip",
+      "run_config": {
+        "bundle_manifest_sha256": "7192aaae62bb9cc54cb9a8d317e43001e75e6377c4e2d03d1ef188448aad4156",
+        "checkpoint_sha256": "820902238fcd5715d559f71a8c8861f2514ea6f61231cf8ab3f3d2b0c1d00461",
+        "confidence_source": "upstream_plddt_csv_fraction_scaled_to_100",
+        "cpu_threads": 2,
+        "exploratory": true,
+        "gpu": "Tesla T4, 15360 MiB, 580.82.07",
+        "internal_secondary_structure": true,
+        "keep_geometry_npz": false,
+        "model": "trRosettaRNA2",
+        "model_commit": "d40a40e36617cb4004a11b0a7603167415ed9c52",
+        "msa_depth_cap": 128,
+        "native_used_for_inference": false,
+        "primary_structure": "unrelaxed_final_recycle",
+        "pyrosetta": false,
+        "recycle": 3,
+        "relax_steps": 0,
+        "seed": 101,
+        "targets": [
+          "R1209",
+          "R1205",
+          "R1296",
+          "R1288",
+          "R1242",
+          "R1212",
+          "8YDC_A",
+          "8HZL_B",
+          "9DIB_B",
+          "8XTP_A"
+        ],
+        "timing_scope": "sum_ss_and_3d_forward",
+        "weights": {
+          "config/model_1.json": "fb8863db5c606abceda7746d42f3e8a3082190ee04f459ad2e698c8baff04af9",
+          "config_ss/model_1_finetune.json": "c8c71017e85c59bde7b8a9aef62905b58c3b43ffd3191a50016c9d7d0fdc8dc2",
+          "config_ss/model_2_finetune.json": "c8c71017e85c59bde7b8a9aef62905b58c3b43ffd3191a50016c9d7d0fdc8dc2",
+          "config_ss/model_3_finetune.json": "c8c71017e85c59bde7b8a9aef62905b58c3b43ffd3191a50016c9d7d0fdc8dc2",
+          "models/model_1.pth.tar": "09e039f3e1383366438f159d27c663a253bd110412cece7da6232d6b31b01d3b",
+          "models_ss/model_1_finetune.pth.tar": "23defcc04f02613c07cf9ca4653e9367845480e249a4c90e32a61cfa82bb6ec8",
+          "models_ss/model_2_finetune.pth.tar": "79ee6324fcf377950d63643a538b1ecd8f5b768f27f40ac63f83060ad66c25a2",
+          "models_ss/model_3_finetune.pth.tar": "6ee709e30ff32f7b90791628b8bde7aa8bc877c2e7878b9f3bcb0e66b4af4eb3"
+        },
+        "weights_reference_digest": "unavailable"
+      }
+    }
+  },
+  "notebooks": {
+    "notebooks/updated10/nufold/evaluation.ipynb": "bc500bee97a4ab54e17bd6b55e80080ccb972bc0aa5f6baf6ddffe72a6455659",
+    "notebooks/updated10/nufold/inference.ipynb": "e37a801d9b80e98ad39bac2ba010672f868c2d67c9b6c76338e5591e133e1e27",
+    "notebooks/updated10/protenix/evaluation.ipynb": "92dbe9decdf251f19373d4de19a47522c1bba2bf8c16dbab89ef8fa82d15b098",
+    "notebooks/updated10/protenix/inference.ipynb": "aba9cdd8ddae2b1263a3a588254736ad74d697b89ae40deb1a33d716aabc936e",
+    "notebooks/updated10/rhofoldplus/evaluation.ipynb": "fe7027ea87a754baa6ca8c068a141d32106b3f77d3fad95b85b2c06a1b0568c1",
+    "notebooks/updated10/rhofoldplus/inference.ipynb": "bf1e41149cd361fecf61f490e5c3dfcee6e3c1b72b23160ce0af927be90e00b3",
+    "notebooks/updated10/trrosettarna2/evaluation.ipynb": "71cb9eb88e32425b6fce18f7277f88261e56a60c21d4d0ee14ca97ccc7f81598",
+    "notebooks/updated10/trrosettarna2/inference.ipynb": "424d048cc6c5e789a5bddca8884304e24e9d57d8b2b2b081161fd8aed27117a5"
+  },
+  "required_private_assets": {
+    "RNA3D_NuFold_Updated10_Kaggle_Inputs.zip": {
+      "bytes": 87572,
+      "sha256": "9f35d8b7b776e878c6e85b5cf18595ded6b20fd1970ee4aae1dd3d4d5a312234"
+    },
+    "RNA3D_NuFold_Updated10_final_20261127T100546348647Z.zip": {
+      "bytes": 1029018,
+      "sha256": "22e8fb30c031f1ec64f929bbdcfe723468a34120c9a57a88a24bf7fe191c11e8"
+    },
+    "RNA3D_Protenix_Updated10_final_20261127T124016947022Z.zip": {
+      "bytes": 5763729,
+      "sha256": "2004652786411b1e51ddd1e103dd11b515bd6d0166f2514687d1afe994c912df"
+    },
+    "RNA3D_RhoFoldPlus_Updated10_Kaggle_Inputs.zip": {
+      "bytes": 1136573,
+      "sha256": "6f8db0e1990934938d89eb888633f8aaccc783c41f6d918b69905f970d2c91cd"
+    },
+    "RNA3D_RhoFoldPlus_Updated10_final_20261127T092055391183Z.zip": {
+      "bytes": 2908353,
+      "sha256": "99442ace723a69ad07b8f63b6a2f8ca0aa8133d9165897177fe75c1d5f65bdf7"
+    },
+    "RNA3D_Updated10_Evaluation_References.zip": {
+      "bytes": 351149,
+      "sha256": "4f9b7e9596ef349b184bac6e7f87fa5f1f6db794a57ec8f6dafab119478de6a6"
+    },
+    "RNA3D_trRosettaRNA2_Updated10_final_20261127T102236031482Z.zip": {
+      "bytes": 1049993,
+      "sha256": "f9113e233c2c4fb7bf5f4377c71074f35a4462a3d0fc229c70d563e08e798a22"
+    }
+  },
+  "scope": "Frozen Updated10 exploratory experiment; notebook publication package, not new execution"
+}
