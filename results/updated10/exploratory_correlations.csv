@@ -1,0 +1,85 @@
+model,predictor,outcome,n_clusters,spearman_rho,p_exact_permutation,p_holm_all_exploratory
+RhoFold+,supplied_depth,tm_score_native_observed_delta,7,-0.40768712416360564,0.37142857142857144,1.0
+RhoFold+,supplied_depth,tm_score_native_observed_msa,7,0.07412493166611012,0.8928571428571429,1.0
+RhoFold+,supplied_depth,lddt_heavy_atom_delta,7,0.03706246583305506,0.969047619047619,1.0
+RhoFold+,supplied_depth,lddt_heavy_atom_msa,7,0.29649972666444047,0.5238095238095238,1.0
+RhoFold+,neff80_supplied,tm_score_native_observed_delta,7,0.30631873731649006,0.5007936507936508,1.0
+RhoFold+,neff80_supplied,tm_score_native_observed_msa,7,0.036037498507822355,0.9492063492063492,1.0
+RhoFold+,neff80_supplied,lddt_heavy_atom_delta,7,0.30631873731649006,0.5007936507936508,1.0
+RhoFold+,neff80_supplied,lddt_heavy_atom_msa,7,0.0900937462695559,0.8571428571428571,1.0
+RhoFold+,length,tm_score_native_observed_delta,7,0.24999999999999997,0.5948412698412698,1.0
+RhoFold+,length,tm_score_native_observed_msa,7,-0.46428571428571425,0.30238095238095236,1.0
+RhoFold+,length,lddt_heavy_atom_delta,7,0.3571428571428571,0.4444444444444444,1.0
+RhoFold+,length,lddt_heavy_atom_msa,7,0.21428571428571425,0.6615079365079365,1.0
+NuFold,supplied_depth,tm_score_native_observed_delta,7,-0.14824986333222023,0.780952380952381,1.0
+NuFold,supplied_depth,tm_score_native_observed_msa,7,-0.14824986333222023,0.780952380952381,1.0
+NuFold,supplied_depth,lddt_heavy_atom_delta,7,-0.2594372608313854,0.5904761904761905,1.0
+NuFold,supplied_depth,lddt_heavy_atom_msa,7,0.3335621924974955,0.4714285714285714,1.0
+NuFold,neff80_supplied,tm_score_native_observed_delta,7,0.0900937462695559,0.8571428571428571,1.0
+NuFold,neff80_supplied,tm_score_native_observed_msa,7,0.10811249552346708,0.8222222222222222,1.0
+NuFold,neff80_supplied,lddt_heavy_atom_delta,7,-0.30631873731649006,0.5007936507936508,1.0
+NuFold,neff80_supplied,lddt_heavy_atom_msa,7,-0.05405624776173354,0.919047619047619,1.0
+NuFold,length,tm_score_native_observed_delta,7,0.21428571428571425,0.6615079365079365,1.0
+NuFold,length,tm_score_native_observed_msa,7,-0.3214285714285714,0.4976190476190476,1.0
+NuFold,length,lddt_heavy_atom_delta,7,-0.03571428571428571,0.9634920634920635,1.0
+NuFold,length,lddt_heavy_atom_msa,7,-0.07142857142857142,0.9063492063492063,1.0
+trRosettaRNA2,supplied_depth,tm_score_native_observed_delta,7,-0.5559369874958259,0.2119047619047619,1.0
+trRosettaRNA2,supplied_depth,tm_score_native_observed_msa,7,-0.22237479499833035,0.6428571428571429,1.0
+trRosettaRNA2,supplied_depth,lddt_heavy_atom_delta,7,-0.7412493166611012,0.07380952380952381,1.0
+trRosettaRNA2,supplied_depth,lddt_heavy_atom_msa,7,0.3706246583305506,0.4166666666666667,1.0
+trRosettaRNA2,neff80_supplied,tm_score_native_observed_delta,7,-0.05405624776173354,0.919047619047619,1.0
+trRosettaRNA2,neff80_supplied,tm_score_native_observed_msa,7,-0.14414999403128942,0.7571428571428571,1.0
+trRosettaRNA2,neff80_supplied,lddt_heavy_atom_delta,7,-0.2522624895547565,0.5825396825396826,1.0
+trRosettaRNA2,neff80_supplied,lddt_heavy_atom_msa,7,-0.10811249552346708,0.8222222222222222,1.0
+trRosettaRNA2,length,tm_score_native_observed_delta,7,-0.03571428571428571,0.9634920634920635,1.0
+trRosettaRNA2,length,tm_score_native_observed_msa,7,-0.7142857142857142,0.0880952380952381,1.0
+trRosettaRNA2,length,lddt_heavy_atom_delta,7,-0.17857142857142855,0.7130952380952381,1.0
+trRosettaRNA2,length,lddt_heavy_atom_msa,7,0.10714285714285712,0.8396825396825397,1.0
+Protenix,supplied_depth,tm_score_native_observed_delta,7,-0.5929994533288809,0.17857142857142858,1.0
+Protenix,supplied_depth,tm_score_native_observed_msa,7,-0.5929994533288809,0.17857142857142858,1.0
+Protenix,supplied_depth,lddt_heavy_atom_delta,7,-0.5188745216627708,0.24523809523809523,1.0
+Protenix,supplied_depth,lddt_heavy_atom_msa,7,0.29649972666444047,0.5238095238095238,1.0
+Protenix,neff80_supplied,tm_score_native_observed_delta,7,0.504524979109513,0.25476190476190474,1.0
+Protenix,neff80_supplied,tm_score_native_observed_msa,7,-0.6306562238868912,0.14365079365079364,1.0
+Protenix,neff80_supplied,lddt_heavy_atom_delta,7,0.036037498507822355,0.9492063492063492,1.0
+Protenix,neff80_supplied,lddt_heavy_atom_msa,7,0.0900937462695559,0.8571428571428571,1.0
+Protenix,length,tm_score_native_observed_delta,7,0.14285714285714285,0.7825396825396825,1.0
+Protenix,length,tm_score_native_observed_msa,7,-0.14285714285714285,0.7825396825396825,1.0
+Protenix,length,lddt_heavy_atom_delta,7,0.10714285714285712,0.8396825396825397,1.0
+Protenix,length,lddt_heavy_atom_msa,7,0.21428571428571425,0.6615079365079365,1.0
+Across-model mean,supplied_depth,tm_score_native_observed_delta,7,-0.5188745216627708,0.24523809523809523,1.0
+Across-model mean,supplied_depth,tm_score_native_observed_msa,7,-0.3706246583305506,0.4166666666666667,1.0
+Across-model mean,supplied_depth,lddt_heavy_atom_delta,7,-0.5188745216627708,0.24523809523809523,1.0
+Across-model mean,supplied_depth,lddt_heavy_atom_msa,7,0.3706246583305506,0.4166666666666667,1.0
+Across-model mean,neff80_supplied,tm_score_native_observed_delta,7,0.19820624179302296,0.6674603174603174,1.0
+Across-model mean,neff80_supplied,tm_score_native_observed_msa,7,-0.28829998806257884,0.5246031746031746,1.0
+Across-model mean,neff80_supplied,lddt_heavy_atom_delta,7,0.036037498507822355,0.9492063492063492,1.0
+Across-model mean,neff80_supplied,lddt_heavy_atom_msa,7,-0.10811249552346708,0.8222222222222222,1.0
+Across-model mean,length,tm_score_native_observed_delta,7,0.14285714285714285,0.7825396825396825,1.0
+Across-model mean,length,tm_score_native_observed_msa,7,-0.6428571428571428,0.1388888888888889,1.0
+Across-model mean,length,lddt_heavy_atom_delta,7,0.10714285714285712,0.8396825396825397,1.0
+Across-model mean,length,lddt_heavy_atom_msa,7,0.10714285714285712,0.8396825396825397,1.0
+RhoFold+,mean_plddt_100_baseline,tm_score_native_observed_baseline,7,0.3571428571428571,0.4444444444444444,1.0
+RhoFold+,mean_plddt_100_baseline,lddt_heavy_atom_baseline,7,0.8928571428571428,0.012301587301587301,1.0
+RhoFold+,mean_plddt_100_msa,tm_score_native_observed_msa,7,0.46428571428571425,0.30238095238095236,1.0
+RhoFold+,mean_plddt_100_msa,lddt_heavy_atom_msa,7,0.7142857142857142,0.0880952380952381,1.0
+RhoFold+,mean_plddt_100_delta,tm_score_native_observed_delta,7,0.8214285714285713,0.034126984126984124,1.0
+RhoFold+,mean_plddt_100_delta,lddt_heavy_atom_delta,7,0.857142857142857,0.023809523809523808,1.0
+NuFold,mean_plddt_100_baseline,tm_score_native_observed_baseline,7,0.7499999999999999,0.06626984126984127,1.0
+NuFold,mean_plddt_100_baseline,lddt_heavy_atom_baseline,7,0.9642857142857142,0.002777777777777778,0.23333333333333334
+NuFold,mean_plddt_100_msa,tm_score_native_observed_msa,7,0.4285714285714285,0.3535714285714286,1.0
+NuFold,mean_plddt_100_msa,lddt_heavy_atom_msa,7,0.857142857142857,0.023809523809523808,1.0
+NuFold,mean_plddt_100_delta,tm_score_native_observed_delta,7,0.5357142857142857,0.2357142857142857,1.0
+NuFold,mean_plddt_100_delta,lddt_heavy_atom_delta,7,0.7857142857142856,0.04801587301587302,1.0
+trRosettaRNA2,mean_plddt_100_baseline,tm_score_native_observed_baseline,7,0.6785714285714285,0.10952380952380952,1.0
+trRosettaRNA2,mean_plddt_100_baseline,lddt_heavy_atom_baseline,7,0.6428571428571428,0.1388888888888889,1.0
+trRosettaRNA2,mean_plddt_100_msa,tm_score_native_observed_msa,7,0.5357142857142857,0.2357142857142857,1.0
+trRosettaRNA2,mean_plddt_100_msa,lddt_heavy_atom_msa,7,0.7142857142857142,0.0880952380952381,1.0
+trRosettaRNA2,mean_plddt_100_delta,tm_score_native_observed_delta,7,0.857142857142857,0.023809523809523808,1.0
+trRosettaRNA2,mean_plddt_100_delta,lddt_heavy_atom_delta,7,0.9642857142857142,0.002777777777777778,0.23333333333333334
+Protenix,mean_plddt_100_baseline,tm_score_native_observed_baseline,7,0.46428571428571425,0.30238095238095236,1.0
+Protenix,mean_plddt_100_baseline,lddt_heavy_atom_baseline,7,0.6785714285714285,0.10952380952380952,1.0
+Protenix,mean_plddt_100_msa,tm_score_native_observed_msa,7,-0.07142857142857142,0.9063492063492063,1.0
+Protenix,mean_plddt_100_msa,lddt_heavy_atom_msa,7,-0.14285714285714285,0.7825396825396825,1.0
+Protenix,mean_plddt_100_delta,tm_score_native_observed_delta,7,0.3214285714285714,0.4976190476190476,1.0
+Protenix,mean_plddt_100_delta,lddt_heavy_atom_delta,7,-0.17857142857142855,0.7130952380952381,1.0
