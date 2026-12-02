@@ -1,0 +1,19 @@
+{
+  "analysis/updated10/README.md": "f329239b4c7f9cf717157e966772947f0688375764650d22c82200be8a010e75",
+  "analysis/updated10/analysis.py": "9c066fd6b0fb4d913f6403bfb2132938fa14305cdb41022f8aad09f4df1dbb22",
+  "analysis/updated10/requirements.txt": "d0066322d3ef6a963dfc3d2534ab36e16274c51b251f0aa9d5e6e4cdfab4504c",
+  "figures/updated10/neff_vs_tm_gain.png": "b206267ebbf5f90f1a5e9f031fcba765122bbe660b5b3faa83820f0daf5a3c30",
+  "figures/updated10/tm_cluster_effects.png": "36ba13608d5f722187130549b086b45148bab97278d32cff761bdb9c6203b31d",
+  "figures/updated10/tm_delta_heatmap.png": "9b892ad5d1219ca1aa5f8caf1ee434b0c1e1342a91dcdbf9d6537d246383541c",
+  "figures/updated10/tm_score_means.png": "b30900a756277e6b2c8119b641043e1f6b12a8c319a29beebb656f3a9e8cf354",
+  "results/updated10/across_model_cluster_statistics.csv": "85d25080094cb55596c27efe4d54788e5b32551630ad7cb8967019c167c7123d",
+  "results/updated10/all_predictions_80.csv": "d8b90162019c2a099a9867d311d49c61b6fbbdb4d5b58725420fbdf65eb77242",
+  "results/updated10/exploratory_correlations.csv": "f512e2ab36127dbb33bb49b9b4a3a96bae09ea2ce7e2051bbec8a2df7f0aa3eb",
+  "results/updated10/msa_tm_pairwise_models.csv": "1ba89430fed85b52d14bf08ac2aa94c8592b18a836749f6be4e646f560841b47",
+  "results/updated10/paired_structural_statistics.csv": "44a8e8ec989e99ef0a81798e1cd2bb9d7fefbb3d6300e0586c290f0f7ea11d9c",
+  "results/updated10/paired_targets_40.csv": "01512723aa5221a2587178c506ad85a932180f1fb130ba5aba9f02f6eb3da920",
+  "results/updated10/performance_descriptive.csv": "4c5fb055e092ec4f8349f492153843186438461bb224a61e90e926cd54d2ea35",
+  "results/updated10/sensitivity_analysis.csv": "138ca13ddd644623c03dcc9f386013bdb69216b26925c98e21e1fcb8aef5e252",
+  "results/updated10/source_provenance.csv": "b34cc28b7add9e04084137c63b610747bb5ee1cfdcfdd8df2263cfab85e8d8c5",
+  "results/updated10/target_msa_metadata.csv": "5a06f32bad9d4536270cfedd08101b68d8adb40d84ad400ca2b3490ab16e7802"
+}
